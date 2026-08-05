@@ -17,8 +17,8 @@ export const useScrollAnimation = (options = {}) => {
         }
       },
       {
-        threshold: 0.2,
-        rootMargin: '0px 0px -100px 0px',
+        threshold: 0.15,
+        rootMargin: '0px 0px -200px 0px',
         ...options,
       }
     );
