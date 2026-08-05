@@ -17,9 +17,9 @@ const HomePage = () => {
       <Header />
       <HeroSection />
       <ServicesSection />
+      <FourSectorsSection />
       <AboutSection />
       <CategoriesSection />
-      <FourSectorsSection />
       <PartnersSection />
       <EdgeSection />
       <CTASection />

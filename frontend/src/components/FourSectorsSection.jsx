@@ -15,7 +15,7 @@ const FourSectorsSection = () => {
           <img 
             src="/four-sectors-cycle.webp" 
             alt="Four Sectors, One Cycle - The AI Economy"
-            className="w-full max-w-4xl h-auto"
+            className="w-full max-w-7xl h-auto"
           />
         </div>
       </div>
