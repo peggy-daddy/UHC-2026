@@ -26,17 +26,17 @@ const ServicesSection = () => {
     <section 
       id="services" 
       ref={sectionRef}
-      className={`py-16 sm:py-24 lg:py-32 bg-black fade-in-section ${isVisible ? 'is-visible' : ''}`}
+      className={`py-12 sm:py-16 lg:py-20 bg-black fade-in-section ${isVisible ? 'is-visible' : ''}`}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Introduction Text */}
         <div className="mb-12 sm:mb-16">
-          <p className="text-base sm:text-lg text-gray-400 leading-relaxed mb-12">
+          <p className="text-base sm:text-lg text-white leading-relaxed mb-12">
             A venture builder and investor partner operating at the intersection of semiconductor, 
             sustainable energy & resources and general ai infrastructure to power the AI-first world.
           </p>
           
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light text-white leading-tight mb-16">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light text-white leading-tight mb-16">
             Venture building the<br />
             foundation of AI.
           </h2>
