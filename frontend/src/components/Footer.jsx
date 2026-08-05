@@ -30,7 +30,7 @@ const Footer = () => {
             <h4 className="text-base sm:text-lg font-normal mb-4">Quick Links</h4>
             <nav className="space-y-2">
               <button
-                onClick={() => scrollToSection('home')}
+                onClick={() => scrollToSection('services')}
                 className="block text-sm sm:text-base text-gray-400 hover:text-white transition-colors"
               >
                 Home

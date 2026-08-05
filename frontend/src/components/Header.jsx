@@ -40,7 +40,7 @@ const Header = () => {
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
             <button
-              onClick={() => scrollToSection('home')}
+              onClick={() => scrollToSection('services')}
               className="text-sm font-medium transition-colors hover:text-gray-300 text-white"
             >
               Home
@@ -78,7 +78,7 @@ const Header = () => {
         <div className="md:hidden bg-black border-t border-gray-800">
           <nav className="px-4 py-4 space-y-3">
             <button
-              onClick={() => scrollToSection('home')}
+              onClick={() => scrollToSection('services')}
               className="block w-full text-left px-3 py-2 text-base font-medium text-white hover:bg-gray-900 rounded-md"
             >
               Home
