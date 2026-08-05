@@ -12,22 +12,6 @@ const AboutSection = () => {
             strategies, and emerging trends, we specialize in revolutionizing traditional business models.
           </p>
         </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-24 mt-16 sm:mt-24">
-          <div className="text-left">
-            <div className="text-6xl sm:text-7xl md:text-8xl font-light text-white mb-4">20+</div>
-            <p className="text-base sm:text-lg text-gray-400">
-              Major Semiconductor, AI Infra & Resources Partnerships
-            </p>
-          </div>
-
-          <div className="text-left">
-            <div className="text-6xl sm:text-7xl md:text-8xl font-light text-white mb-4">$300M</div>
-            <p className="text-base sm:text-lg text-gray-400">
-              Market Value of Satisfied Clients from List-Cos to SMEs
-            </p>
-          </div>
-        </div>
       </div>
     </section>
   );

@@ -22,9 +22,16 @@ const categories = [
   {
     title: 'ESG PROJECTS',
     items: [
-      'Eco-Travel & Sustainability Projects',
+      'Eco-travel, ESG Advisory, Carbon-free Energy Firming',
     ],
     image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&q=80',
+  },
+  {
+    title: 'FINANCE',
+    items: [
+      'Bankable assets, Democratizing liquidity',
+    ],
+    image: 'https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=800&q=80',
   },
 ];
 
@@ -38,7 +45,7 @@ const CategoriesSection = () => {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
           {categories.map((category, index) => (
             <Card
               key={index}

@@ -63,10 +63,10 @@ const ContactSection = () => {
               <div>
                 <h3 className="text-lg font-semibold text-white mb-1">Email</h3>
                 <a
-                  href="mailto:info@dt-house.com"
+                  href="mailto:admin@dt-house.com"
                   className="text-gray-400 hover:text-white transition-colors"
                 >
-                  info@dt-house.com
+                  admin@dt-house.com
                 </a>
               </div>
             </div>

@@ -18,6 +18,10 @@ const HeroSection = () => {
             HOUSE
           </h1>
 
+          <p className="text-base sm:text-lg md:text-xl text-gray-400 max-w-3xl mx-auto px-4">
+            DT — where energy, intelligence and capital flow in one House
+          </p>
+
           <button
             onClick={scrollToServices}
             className="mt-12 inline-flex items-center justify-center group"
