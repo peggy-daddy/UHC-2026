@@ -5,8 +5,10 @@ import { Textarea } from './ui/textarea';
 import { Button } from './ui/button';
 import { toast } from '../hooks/use-toast';
 import { MapPin, Mail } from 'lucide-react';
+import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const ContactSection = () => {
+  const [sectionRef, isVisible] = useScrollAnimation();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -39,7 +41,11 @@ const ContactSection = () => {
   };
 
   return (
-    <section id="contact" className="py-16 sm:py-24 lg:py-32 bg-black border-t border-gray-900">
+    <section 
+      id="contact" 
+      ref={sectionRef}
+      className={`py-16 sm:py-24 lg:py-32 bg-black border-t border-gray-900 fade-in-section ${isVisible ? 'is-visible' : ''}`}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
           {/* Contact Information */}

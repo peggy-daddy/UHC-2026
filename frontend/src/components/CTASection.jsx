@@ -1,7 +1,10 @@
 import React from 'react';
 import { Button } from './ui/button';
+import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const CTASection = () => {
+  const [sectionRef, isVisible] = useScrollAnimation();
+
   const scrollToContact = () => {
     const element = document.getElementById('contact');
     if (element) {
@@ -10,7 +13,10 @@ const CTASection = () => {
   };
 
   return (
-    <section className="py-16 sm:py-24 lg:py-32 bg-black border-t border-gray-900 relative overflow-hidden">
+    <section 
+      ref={sectionRef}
+      className={`py-16 sm:py-24 lg:py-32 bg-black border-t border-gray-900 relative overflow-hidden fade-in-section ${isVisible ? 'is-visible' : ''}`}
+    >
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-light text-white mb-6 sm:mb-8 leading-tight">
           Ready to build the<br />

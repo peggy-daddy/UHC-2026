@@ -1,4 +1,5 @@
 import React from 'react';
+import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const services = [
   {
@@ -19,8 +20,14 @@ const services = [
 ];
 
 const ServicesSection = () => {
+  const [sectionRef, isVisible] = useScrollAnimation();
+
   return (
-    <section id="services" className="py-16 sm:py-24 lg:py-32 bg-black">
+    <section 
+      id="services" 
+      ref={sectionRef}
+      className={`py-16 sm:py-24 lg:py-32 bg-black fade-in-section ${isVisible ? 'is-visible' : ''}`}
+    >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Introduction Text */}
         <div className="mb-12 sm:mb-16">

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Card } from './ui/card';
+import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const categories = [
   {
@@ -36,8 +37,13 @@ const categories = [
 ];
 
 const CategoriesSection = () => {
+  const [sectionRef, isVisible] = useScrollAnimation();
+
   return (
-    <section className="py-16 sm:py-24 lg:py-32 bg-black border-t border-gray-800">
+    <section 
+      ref={sectionRef}
+      className={`py-16 sm:py-24 lg:py-32 bg-black border-t border-gray-800 fade-in-section ${isVisible ? 'is-visible' : ''}`}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-12 sm:mb-16">
           <h2 className="text-sm font-normal text-gray-600 uppercase tracking-wider">
