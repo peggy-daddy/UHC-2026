@@ -10,12 +10,14 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-gray-900 text-white py-12 sm:py-16">
+    <footer className="bg-black text-white py-12 sm:py-16 border-t border-gray-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="text-xl sm:text-2xl font-bold mb-4">DT HOUSE</h3>
+            <div className="border-2 border-white px-3 py-1 inline-block mb-4">
+              <h3 className="text-lg font-light tracking-wider">DT HOUSE</h3>
+            </div>
             <p className="text-sm sm:text-base text-gray-400">
               Building the foundation of AI infrastructure
             </p>
@@ -62,7 +64,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-gray-800 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
+        <div className="pt-8 border-t border-gray-900 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
           <p className="text-xs sm:text-sm text-gray-400">
             Copyright 2024© DT HOUSE
           </p>

@@ -25,42 +25,36 @@ const Header = () => {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-white/95 backdrop-blur-sm shadow-md' : 'bg-transparent'
+        isScrolled ? 'bg-black/95 backdrop-blur-sm' : 'bg-black'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-20">
-          <div className="flex items-center space-x-2">
-            <span className={`text-xl sm:text-2xl font-bold transition-colors ${
-              isScrolled ? 'text-gray-900' : 'text-white'
-            }`}>
-              DT HOUSE
-            </span>
+          <div className="flex items-center space-x-3">
+            <div className="border-2 border-white px-3 py-1">
+              <span className="text-lg sm:text-xl font-light tracking-wider text-white">
+                DT HOUSE
+              </span>
+            </div>
           </div>
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
             <button
               onClick={() => scrollToSection('home')}
-              className={`text-sm font-medium transition-colors hover:text-blue-600 ${
-                isScrolled ? 'text-gray-700' : 'text-white/90'
-              }`}
+              className="text-sm font-medium transition-colors hover:text-gray-300 text-white"
             >
               Home
             </button>
             <button
               onClick={() => scrollToSection('about')}
-              className={`text-sm font-medium transition-colors hover:text-blue-600 ${
-                isScrolled ? 'text-gray-700' : 'text-white/90'
-              }`}
+              className="text-sm font-medium transition-colors hover:text-gray-300 text-white"
             >
               About
             </button>
             <button
               onClick={() => scrollToSection('contact')}
-              className={`text-sm font-medium transition-colors hover:text-blue-600 ${
-                isScrolled ? 'text-gray-700' : 'text-white/90'
-              }`}
+              className="text-sm font-medium transition-colors hover:text-gray-300 text-white"
             >
               Contact
             </button>
@@ -72,9 +66,9 @@ const Header = () => {
             className="md:hidden p-2"
           >
             {isMobileMenuOpen ? (
-              <X className={isScrolled ? 'text-gray-900' : 'text-white'} size={24} />
+              <X className="text-white" size={24} />
             ) : (
-              <Menu className={isScrolled ? 'text-gray-900' : 'text-white'} size={24} />
+              <Menu className="text-white" size={24} />
             )}
           </button>
         </div>
@@ -82,23 +76,23 @@ const Header = () => {
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="md:hidden bg-white border-t border-gray-200">
+        <div className="md:hidden bg-black border-t border-gray-800">
           <nav className="px-4 py-4 space-y-3">
             <button
               onClick={() => scrollToSection('home')}
-              className="block w-full text-left px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md"
+              className="block w-full text-left px-3 py-2 text-base font-medium text-white hover:bg-gray-900 rounded-md"
             >
               Home
             </button>
             <button
               onClick={() => scrollToSection('about')}
-              className="block w-full text-left px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md"
+              className="block w-full text-left px-3 py-2 text-base font-medium text-white hover:bg-gray-900 rounded-md"
             >
               About
             </button>
             <button
               onClick={() => scrollToSection('contact')}
-              className="block w-full text-left px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md"
+              className="block w-full text-left px-3 py-2 text-base font-medium text-white hover:bg-gray-900 rounded-md"
             >
               Contact
             </button>
