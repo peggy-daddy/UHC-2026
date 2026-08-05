@@ -31,7 +31,7 @@ const Header = () => {
         <div className="flex items-center justify-between h-16 sm:h-20">
           <div className="flex items-center">
             <img 
-              src="https://i.imgur.com/9qY8ZJL.png" 
+              src="/logo.png" 
               alt="DT House Logo" 
               className="h-8 sm:h-10 w-auto"
             />

@@ -16,7 +16,7 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <img 
-              src="https://i.imgur.com/9qY8ZJL.png" 
+              src="/logo.png" 
               alt="DT House Logo" 
               className="h-8 w-auto mb-4"
             />
