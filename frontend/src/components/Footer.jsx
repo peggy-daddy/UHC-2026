@@ -10,14 +10,16 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-black text-white py-12 sm:py-16 border-t border-gray-900">
+    <footer className="bg-black text-white py-12 sm:py-16 border-t border-gray-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <div className="border-2 border-white px-3 py-1 inline-block mb-4">
-              <h3 className="text-lg font-light tracking-wider">DT HOUSE</h3>
-            </div>
+            <img 
+              src="https://i.imgur.com/9qY8ZJL.png" 
+              alt="DT House Logo" 
+              className="h-8 w-auto mb-4"
+            />
             <p className="text-sm sm:text-base text-gray-400">
               Building the foundation of AI infrastructure
             </p>
@@ -25,7 +27,7 @@ const Footer = () => {
 
           {/* Navigation */}
           <div>
-            <h4 className="text-base sm:text-lg font-semibold mb-4">Quick Links</h4>
+            <h4 className="text-base sm:text-lg font-normal mb-4">Quick Links</h4>
             <nav className="space-y-2">
               <button
                 onClick={() => scrollToSection('home')}
@@ -50,7 +52,7 @@ const Footer = () => {
 
           {/* Social */}
           <div>
-            <h4 className="text-base sm:text-lg font-semibold mb-4">Connect</h4>
+            <h4 className="text-base sm:text-lg font-normal mb-4">Connect</h4>
             <a
               href="https://www.linkedin.com/company/upperhouse-group/"
               target="_blank"
@@ -64,7 +66,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-gray-900 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
+        <div className="pt-8 border-t border-gray-800 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
           <p className="text-xs sm:text-sm text-gray-400">
             Copyright 2024© DT HOUSE
           </p>

@@ -1,57 +1,62 @@
 import React from 'react';
-import { Card, CardContent } from './ui/card';
-import { Cpu, Zap, Network } from 'lucide-react';
 
 const services = [
   {
     number: '01',
-    title: 'AI Infrastructure',
+    title: 'AI INFRASTRUCTURE',
     description: 'We build AI infrastructure with our partners, across every layer of the stack from silicon and hardware up.',
-    icon: Cpu,
   },
   {
     number: '02',
-    title: 'AI Deployment',
+    title: 'AI DEPLOYMENT',
     description: 'We help enterprises put AI into production, integrated, running, and ready to scale.',
-    icon: Zap,
   },
   {
     number: '03',
-    title: 'Partner & Vendor Network',
+    title: 'PARTNER & VENDOR NETWORK',
     description: 'We partner with specialists building AI\'s physical layer, from the ground up.',
-    icon: Network,
   },
 ];
 
 const ServicesSection = () => {
   return (
-    <section id="services" className="py-16 sm:py-24 lg:py-32 bg-black border-t border-gray-900">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-          {services.map((service, index) => {
-            const Icon = service.icon;
-            return (
-              <Card
-                key={index}
-                className="group border-2 border-gray-800 bg-black hover:border-white transition-all duration-300 hover:shadow-xl"
-              >
-                <CardContent className="p-6 sm:p-8">
-                  <div className="flex items-start space-x-4">
-                    <div className="flex-shrink-0">
-                      <div className="w-12 h-12 rounded-lg bg-gray-900 group-hover:bg-gray-800 flex items-center justify-center transition-colors duration-300">
-                        <Icon className="text-white" size={24} />
-                      </div>
-                    </div>
-                    <div className="flex-1 min-w-0">
-                      <div className="text-sm font-bold text-gray-600 mb-2">{service.number}</div>
-                      <h3 className="text-xl sm:text-2xl font-bold text-white mb-3">{service.title}</h3>
-                      <p className="text-sm sm:text-base text-gray-400 leading-relaxed">{service.description}</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            );
-          })}
+    <section id="services" className="py-16 sm:py-24 lg:py-32 bg-black">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Introduction Text */}
+        <div className="mb-12 sm:mb-16">
+          <p className="text-base sm:text-lg text-gray-400 leading-relaxed mb-12">
+            A venture builder and investor partner operating at the intersection of semiconductor, 
+            sustainable energy & resources and general ai infrastructure to power the AI-first world.
+          </p>
+          
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light text-white leading-tight mb-16">
+            Venture building the<br />
+            foundation of AI.
+          </h2>
+        </div>
+
+        {/* Services List */}
+        <div className="space-y-8">
+          {services.map((service, index) => (
+            <div
+              key={index}
+              className="grid grid-cols-12 gap-4 sm:gap-8 py-6 border-b border-gray-800 last:border-b-0"
+            >
+              <div className="col-span-2 sm:col-span-1">
+                <div className="text-base sm:text-lg font-normal text-gray-600">{service.number}</div>
+              </div>
+              <div className="col-span-10 sm:col-span-5">
+                <h3 className="text-base sm:text-lg font-normal text-white uppercase tracking-wide">
+                  {service.title}
+                </h3>
+              </div>
+              <div className="col-span-12 sm:col-span-6">
+                <p className="text-sm sm:text-base text-gray-400 leading-relaxed">
+                  {service.description}
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>

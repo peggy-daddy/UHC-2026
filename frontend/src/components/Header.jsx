@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
-import { Button } from './ui/button';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -30,12 +29,12 @@ const Header = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-20">
-          <div className="flex items-center space-x-3">
-            <div className="border-2 border-white px-3 py-1">
-              <span className="text-lg sm:text-xl font-light tracking-wider text-white">
-                DT HOUSE
-              </span>
-            </div>
+          <div className="flex items-center">
+            <img 
+              src="https://i.imgur.com/9qY8ZJL.png" 
+              alt="DT House Logo" 
+              className="h-8 sm:h-10 w-auto"
+            />
           </div>
 
           {/* Desktop Navigation */}

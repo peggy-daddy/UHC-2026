@@ -18,11 +18,6 @@ const HeroSection = () => {
             HOUSE
           </h1>
 
-          <p className="max-w-3xl mx-auto text-base sm:text-lg md:text-xl text-gray-400 leading-relaxed px-4 sm:px-6 mt-12">
-            A venture builder and investor partner operating at the intersection of semiconductor, 
-            sustainable energy & resources and general AI infrastructure to power the AI-first world.
-          </p>
-
           <button
             onClick={scrollToServices}
             className="mt-12 inline-flex items-center justify-center group"
