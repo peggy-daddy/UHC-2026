@@ -44,9 +44,10 @@ const ContactSection = () => {
     <section 
       id="contact" 
       ref={sectionRef}
-      className={`py-16 sm:py-24 lg:py-32 bg-black border-t border-gray-900 fade-in-section ${isVisible ? 'is-visible' : ''}`}
+      className={`py-16 sm:py-24 lg:py-32 bg-black fade-in-section ${isVisible ? 'is-visible' : ''}`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="border-t border-gray-800 pt-16 sm:pt-24"></div>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
           {/* Contact Information */}
           <div className="space-y-8">

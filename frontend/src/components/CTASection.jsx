@@ -15,9 +15,11 @@ const CTASection = () => {
   return (
     <section 
       ref={sectionRef}
-      className={`py-16 sm:py-24 lg:py-32 bg-black border-t border-gray-900 relative overflow-hidden fade-in-section ${isVisible ? 'is-visible' : ''}`}
+      className={`py-16 sm:py-24 lg:py-32 bg-black relative overflow-hidden fade-in-section ${isVisible ? 'is-visible' : ''}`}
     >
-      <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="border-t border-gray-800 pt-16 sm:pt-24"></div>
+        <div className="relative z-10 max-w-4xl mx-auto text-center">
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-light text-white mb-6 sm:mb-8 leading-tight">
           Ready to build the<br />
           AI future together?
@@ -29,6 +31,7 @@ const CTASection = () => {
         >
           Contact us
         </Button>
+        </div>
       </div>
     </section>
   );

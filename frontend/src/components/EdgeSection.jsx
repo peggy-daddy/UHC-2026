@@ -30,10 +30,10 @@ const EdgeSection = () => {
   return (
     <section 
       ref={sectionRef}
-      className={`py-16 sm:py-24 lg:py-32 bg-black border-t border-gray-800 fade-in-section ${isVisible ? 'is-visible' : ''}`}
+      className={`py-16 sm:py-24 lg:py-32 bg-black fade-in-section ${isVisible ? 'is-visible' : ''}`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mb-12 sm:mb-16">
+        <div className="border-t border-gray-800 pt-16 sm:pt-24 mb-12 sm:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-light text-white">
             Our Edge
           </h2>

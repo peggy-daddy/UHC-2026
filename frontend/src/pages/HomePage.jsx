@@ -4,6 +4,7 @@ import HeroSection from '../components/HeroSection';
 import ServicesSection from '../components/ServicesSection';
 import AboutSection from '../components/AboutSection';
 import CategoriesSection from '../components/CategoriesSection';
+import FourSectorsSection from '../components/FourSectorsSection';
 import PartnersSection from '../components/PartnersSection';
 import EdgeSection from '../components/EdgeSection';
 import CTASection from '../components/CTASection';
@@ -18,6 +19,7 @@ const HomePage = () => {
       <ServicesSection />
       <AboutSection />
       <CategoriesSection />
+      <FourSectorsSection />
       <PartnersSection />
       <EdgeSection />
       <CTASection />
