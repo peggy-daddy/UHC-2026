@@ -31,22 +31,24 @@ const PartnersSection = () => {
           </h2>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 sm:gap-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 lg:gap-12">
           {partners.map((partner, index) => (
             <div
               key={index}
-              className="flex items-center justify-center px-8 py-8 bg-gray-200 rounded-full hover:bg-gray-300 transition-colors duration-300 min-h-[80px]"
+              className="flex items-center justify-center"
             >
               {partner.logo ? (
                 <img 
                   src={partner.logo} 
                   alt={partner.name}
-                  className="h-14 w-auto max-w-full object-contain"
+                  className="w-full h-auto object-contain max-h-24 opacity-70 hover:opacity-100 transition-opacity duration-300"
                 />
               ) : (
-                <span className="text-base font-semibold text-gray-700">
-                  {partner.name}
-                </span>
+                <div className="text-center">
+                  <span className="text-sm font-medium text-gray-500">
+                    {partner.name}
+                  </span>
+                </div>
               )}
             </div>
           ))}
