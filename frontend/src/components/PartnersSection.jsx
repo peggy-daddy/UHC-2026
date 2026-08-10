@@ -35,16 +35,16 @@ const PartnersSection = () => {
           {partners.map((partner, index) => (
             <div
               key={index}
-              className="flex items-center justify-center px-6 py-6 bg-gray-200 rounded-full hover:bg-gray-300 transition-colors duration-300"
+              className="flex items-center justify-center px-8 py-8 bg-gray-200 rounded-full hover:bg-gray-300 transition-colors duration-300 min-h-[80px]"
             >
               {partner.logo ? (
                 <img 
                   src={partner.logo} 
                   alt={partner.name}
-                  className="h-8 w-auto max-w-full object-contain"
+                  className="h-14 w-auto max-w-full object-contain"
                 />
               ) : (
-                <span className="text-sm font-semibold text-gray-700">
+                <span className="text-base font-semibold text-gray-700">
                   {partner.name}
                 </span>
               )}
