@@ -41,7 +41,7 @@ const PartnersSection = () => {
                 <img 
                   src={partner.logo} 
                   alt={partner.name}
-                  className="w-full h-auto object-contain max-h-24 opacity-70 hover:opacity-100 transition-opacity duration-300"
+                  className="w-full h-auto object-contain max-h-24"
                 />
               ) : (
                 <div className="text-center">
