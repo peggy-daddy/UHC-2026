@@ -102,7 +102,7 @@
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
 
-user_problem_statement: "Test the category tile images on the DT House website - verify all 4 category cards in the AI INFRASTRUCTURE & ESG section have correct images loading properly"
+user_problem_statement: "Test the partner logos section on the DT House website - verify all 12 partner slots in the Selected Partners section have correct display (5 with logo images, 7 with text names)"
 
 frontend:
   - task: "Category tile images display"
@@ -117,15 +117,27 @@ frontend:
           agent: "testing"
           comment: "All 4 category tile images verified and working correctly. SEMICONDUCTOR & MATERIALS has colorful semiconductor chip image (2000x1309px), ENERGY & INFRASTRUCTURE has industrial infrastructure/silo image (1500x2000px), ESG PROJECTS has sustainability image from Unsplash (800x458px), FINANCE has business/finance image with people working (340x274px). All images loading without errors, proper aspect ratios (1.09), fitting correctly within 256px height cards. Desktop viewport (1920x800) displays all 4 cards in single row as designed."
 
+  - task: "Partner logos section display"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/components/PartnersSection.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "All partner logos section requirements verified and working correctly. Grid contains exactly 12 partner slots as expected. 5 partners display actual logo images: Sinarmars (red/gray logo), Lenovo (red logo), VNET (blue/green Chinese characters + VNET), Plus Renewables (yellow sunburst + text), SPT (SPT logo) - all at 32px height (h-8). 7 partners display text names only: Datature, LibrAI, Negawall, Fairatmos, Climind, Capcon, GDS. All logos have consistent sizing (32px height), centered in white pill-shaped backgrounds (bg-gray-200 rounded-full), hover effects working (hover:bg-gray-300 transition). Desktop viewport (1920x800) displays grid properly with responsive layout (grid-cols-2 sm:grid-cols-3 md:grid-cols-4). Screenshots captured showing complete partners grid."
+
 metadata:
   created_by: "testing_agent"
   version: "1.0"
-  test_sequence: 1
+  test_sequence: 2
   run_ui: true
 
 test_plan:
   current_focus:
-    - "Category tile images display"
+    - "Partner logos section display"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
@@ -133,3 +145,5 @@ test_plan:
 agent_communication:
     - agent: "testing"
       message: "Completed verification test of category tile images. All 4 images (SEMICONDUCTOR & MATERIALS, ENERGY & INFRASTRUCTURE, ESG PROJECTS, FINANCE) are loading correctly with proper dimensions and aspect ratios. No issues found. Screenshots captured showing all cards displayed properly on desktop viewport."
+    - agent: "testing"
+      message: "Completed verification test of partner logos section. All 12 partner slots verified: 5 with actual logo images (Sinarmars, Lenovo, VNET, Plus Renewables, SPT) at consistent 32px height, 7 with text names (Datature, LibrAI, Negawall, Fairatmos, Climind, Capcon, GDS). White pill-shaped backgrounds, centered content, and hover effects all working correctly. No issues found."

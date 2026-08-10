@@ -2,18 +2,18 @@ import React from 'react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const partners = [
-  { name: 'Sinarmars', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=Sinarmars' },
-  { name: 'Datature', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=Datature' },
-  { name: 'LibrAI', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=LibrAI' },
-  { name: 'Negawall', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=Negawall' },
-  { name: 'Fairatmos', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=Fairatmos' },
-  { name: 'Climind', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=Climind' },
-  { name: 'Lenovo', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=Lenovo' },
-  { name: 'Capcon', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=Capcon' },
-  { name: 'GDS', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=GDS' },
-  { name: 'VNET', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=VNET' },
-  { name: 'Plus Renewables', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=Plus+Renewables' },
-  { name: 'Dinglong', logo: 'https://via.placeholder.com/150x40/e5e7eb/1f2937?text=Dinglong' },
+  { name: 'Sinarmars', logo: '/sinarmars-logo.png' },
+  { name: 'Datature', logo: null },
+  { name: 'LibrAI', logo: null },
+  { name: 'Negawall', logo: null },
+  { name: 'Fairatmos', logo: null },
+  { name: 'Climind', logo: null },
+  { name: 'Lenovo', logo: '/lenovo-logo.png' },
+  { name: 'Capcon', logo: null },
+  { name: 'GDS', logo: null },
+  { name: 'VNET', logo: '/vnet-logo.png' },
+  { name: 'Plus Renewables', logo: '/plus-renewables-logo.png' },
+  { name: 'SPT', logo: '/spt-logo.png' },
 ];
 
 const PartnersSection = () => {
@@ -35,13 +35,19 @@ const PartnersSection = () => {
           {partners.map((partner, index) => (
             <div
               key={index}
-              className="flex items-center justify-center px-6 py-4 bg-gray-200 rounded-full hover:bg-gray-300 transition-colors duration-300"
+              className="flex items-center justify-center px-6 py-6 bg-gray-200 rounded-full hover:bg-gray-300 transition-colors duration-300"
             >
-              <img 
-                src={partner.logo} 
-                alt={partner.name}
-                className="h-6 w-auto object-contain"
-              />
+              {partner.logo ? (
+                <img 
+                  src={partner.logo} 
+                  alt={partner.name}
+                  className="h-8 w-auto max-w-full object-contain"
+                />
+              ) : (
+                <span className="text-sm font-semibold text-gray-700">
+                  {partner.name}
+                </span>
+              )}
             </div>
           ))}
         </div>
