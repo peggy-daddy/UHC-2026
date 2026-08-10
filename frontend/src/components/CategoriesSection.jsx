@@ -10,7 +10,7 @@ const categories = [
       'High Purity Gases & Specialty Metals,',
       'OSAT tools & Consumables',
     ],
-    image: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80',
+    image: '/semiconductor-tile.webp',
   },
   {
     title: 'ENERGY & INFRASTRUCTURE',
@@ -18,7 +18,7 @@ const categories = [
       'Fuels & Biofuels, LNG, Renewables, Zoned Datacenter Land,',
       'Rackspace & Compute',
     ],
-    image: 'https://images.unsplash.com/photo-1614935151651-0bea6508db6b?w=800&q=80',
+    image: '/energy-tile.webp',
   },
   {
     title: 'ESG PROJECTS',
@@ -32,7 +32,7 @@ const categories = [
     items: [
       'Bankable assets, Democratizing liquidity',
     ],
-    image: 'https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=800&q=80',
+    image: '/finance-tile.png',
   },
 ];
 
