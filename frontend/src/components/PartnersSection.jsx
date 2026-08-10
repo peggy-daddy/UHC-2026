@@ -3,13 +3,13 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const partners = [
   { name: 'Sinarmars', logo: '/sinarmars-logo.png' },
-  { name: 'Datature', logo: null },
+  { name: 'Datature', logo: '/datature-logo.png' },
   { name: 'LibrAI', logo: null },
-  { name: 'Negawall', logo: null },
-  { name: 'Fairatmos', logo: null },
-  { name: 'Climind', logo: null },
+  { name: 'Negawall', logo: '/negawatt-logo.png' },
+  { name: 'Fairatmos', logo: '/fairatmos-logo.png' },
+  { name: 'Climind', logo: '/climind-logo.png' },
   { name: 'Lenovo', logo: '/lenovo-logo.png' },
-  { name: 'Capcon', logo: null },
+  { name: 'Capcon', logo: '/capcon-logo.png' },
   { name: 'GDS', logo: null },
   { name: 'VNET', logo: '/vnet-logo.png' },
   { name: 'Plus Renewables', logo: '/plus-renewables-logo.png' },
