@@ -14,6 +14,9 @@ const partners = [
   { name: 'VNET', logo: '/vnet-logo.png' },
   { name: 'Plus Renewables', logo: '/plus-renewables-logo.png' },
   { name: 'Dinglong', logo: '/dinglong.png' },
+  { name: 'Shenzhen innoX', logo: '/shenzhen-innox.png' },
+  { name: 'JD International', logo: '/jd-international.png' },
+  { name: 'MBZUAI', logo: '/mbzuai.png' },
 ];
 
 const PartnersSection = () => {
