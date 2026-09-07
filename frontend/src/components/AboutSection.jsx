@@ -14,9 +14,8 @@ const AboutSection = () => {
         <div className="border-t border-gray-800 pt-12 sm:pt-16 mb-8 sm:mb-12">
           <h2 className="text-sm font-normal text-gray-600 uppercase tracking-wider mb-8">WHO WE ARE</h2>
           <p className="max-w-6xl text-2xl sm:text-3xl md:text-4xl text-white leading-relaxed font-light">
-            DT House (FKA Upperhouse), now headquartered in Masdar City, Abu Dhabi, has emerged as a 
-            boutique powerhouse in business transformation since 2020. By integrating advanced AI, ESG 
-            strategies, and emerging trends, we specialize in revolutionizing traditional business models.
+            DT House (FKA Upperhouse), now headquartered in Abu Dhabi, emerged as a boutique powerhouse in business transformation since 2020. 
+            By integrating new infrastructure & materials, ESG practices and sustainable finance: we specialize in shaping traditional business models in an AI-first world.
           </p>
         </div>
       </div>
