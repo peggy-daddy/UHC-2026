@@ -13,7 +13,7 @@ const partners = [
   { name: 'GDS', logo: '/gds-logo.png' },
   { name: 'VNET', logo: '/vnet-logo.png' },
   { name: 'Plus Renewables', logo: '/plus-renewables-logo.png' },
-  { name: 'SPT', logo: '/spt-logo.png' },
+  { name: 'Dinglong', logo: '/dinglong.png' },
 ];
 
 const PartnersSection = () => {
