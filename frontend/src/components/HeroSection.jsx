@@ -18,14 +18,7 @@ const HeroSection = () => {
           loop
           muted
           playsInline
-          key="hero-video"
-          style={{
-            width: '100%',
-            height: '100%',
-            objectFit: 'contain',
-            maxWidth: '100%',
-            maxHeight: '100%'
-          }}
+          className="hero-video-full"
         >
           <source src="/hero-background.mp4" type="video/mp4" />
         </video>
