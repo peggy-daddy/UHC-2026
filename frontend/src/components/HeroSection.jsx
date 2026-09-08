@@ -17,7 +17,10 @@ const HeroSection = () => {
         loop
         muted
         playsInline
-        className="absolute inset-0 w-full h-full object-contain bg-black"
+        className="absolute inset-0 w-full h-full object-cover bg-black"
+        style={{
+          objectPosition: 'center top'
+        }}
       >
         <source src="/hero-background.mp4" type="video/mp4" />
       </video>
