@@ -22,8 +22,13 @@ const HeroSection = () => {
         <source src="/hero-background.mp4" type="video/mp4" />
       </video>
       
-      {/* Dark overlay for better text readability */}
-      <div className="absolute inset-0 bg-black/40 z-5"></div>
+      {/* Radial gradient overlay - darker at center, lighter at edges */}
+      <div 
+        className="absolute inset-0 z-5"
+        style={{
+          background: 'radial-gradient(circle at center, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.2) 100%)'
+        }}
+      ></div>
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-32 text-center">
         <div className="space-y-6 sm:space-y-8">
