@@ -4,7 +4,7 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 const partners = [
   { name: 'Sinarmars', logo: '/sinarmars-logo.png' },
   { name: 'Datature', logo: '/datature-logo.png' },
-  { name: 'LibrAI', logo: '/librai-logo.png' },
+  { name: 'Wright Partners', logo: '/wright-partners.png' },
   { name: 'Negawall', logo: '/negawatt-logo.png' },
   { name: 'Fairatmos', logo: '/fairatmos-logo.png' },
   { name: 'Climind', logo: '/climind-logo.png' },
