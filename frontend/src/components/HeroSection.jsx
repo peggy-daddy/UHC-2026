@@ -10,7 +10,7 @@ const HeroSection = () => {
   };
 
   return (
-    <section id="home" className="relative flex items-center justify-center bg-black overflow-hidden" style={{ minHeight: '100vh' }}>
+    <section id="home" className="relative flex items-center justify-center bg-black overflow-hidden" style={{ minHeight: '120vh' }}>
       {/* Video Background */}
       <div className="absolute inset-0 flex items-center justify-center bg-black">
         <video
@@ -18,10 +18,10 @@ const HeroSection = () => {
           loop
           muted
           playsInline
-          className="w-full h-full"
           style={{
-            objectFit: 'cover',
-            objectPosition: 'center 30%'
+            width: '100%',
+            height: '100%',
+            objectFit: 'contain'
           }}
         >
           <source src="/hero-background.mp4" type="video/mp4" />
