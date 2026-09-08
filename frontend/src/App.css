@@ -29,13 +29,23 @@ html {
 
 /* Hero video - force contain to show full video */
 .hero-video-full {
-  width: 85% !important;
+  /* Mobile: full width, cover to fill screen */
+  width: 100% !important;
   height: 100% !important;
-  margin: 0 auto !important;
-  object-fit: contain !important;
-  object-position: center center !important;
-  max-width: 85% !important;
+  object-fit: cover !important;
+  object-position: center 35% !important;
+  max-width: 100% !important;
   max-height: 100% !important;
+}
+
+/* Desktop/Tablet: add side padding to show full height with clouds */
+@media (min-width: 768px) {
+  .hero-video-full {
+    width: 85% !important;
+    margin: 0 auto !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+  }
 }
 
 
