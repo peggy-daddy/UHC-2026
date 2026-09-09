@@ -23,7 +23,6 @@ const HeroSection = () => {
           x5-video-player-fullscreen="false"
           x5-video-orientation="portraint"
           preload="auto"
-          poster="/video-poster.jpg"
           className="hero-video-full"
         >
           <source src="/hero-background.mp4" type="video/mp4" />
