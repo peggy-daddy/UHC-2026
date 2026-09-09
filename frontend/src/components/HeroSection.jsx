@@ -3,15 +3,20 @@ import { ArrowDown } from 'lucide-react';
 
 const HeroSection = () => {
   const [isWeChat, setIsWeChat] = useState(false);
+  const [showPoster, setShowPoster] = useState(false);
 
   useEffect(() => {
-    // Detect WeChat browser on mobile devices only
+    // Detect WeChat browser (mobile or desktop)
     const isWeChatBrowser = /MicroMessenger/i.test(navigator.userAgent);
-    const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-    const isWeChatMobile = isWeChatBrowser && isMobile;
-    
-    setIsWeChat(isWeChatMobile);
+    setIsWeChat(isWeChatBrowser);
   }, []);
+
+  const handleVideoError = () => {
+    // If video fails to load in WeChat, show poster instead
+    if (isWeChat) {
+      setShowPoster(true);
+    }
+  };
 
   const scrollToServices = () => {
     const element = document.getElementById('services');
@@ -22,10 +27,10 @@ const HeroSection = () => {
 
   return (
     <section id="home" className="relative flex items-center justify-center bg-black overflow-hidden" style={{ minHeight: '120vh' }}>
-      {/* Video Background or Poster Image */}
+      {/* Video Background with WeChat Error Handling */}
       <div className="absolute inset-0 flex items-center justify-center bg-black">
-        {isWeChat ? (
-          /* WeChat Mobile: Show static poster image */
+        {isWeChat && showPoster ? (
+          /* WeChat fallback: Show poster if video failed to load */
           <img
             src="/video-poster.jpg"
             alt="DT House"
@@ -33,7 +38,7 @@ const HeroSection = () => {
             style={{ objectFit: 'cover' }}
           />
         ) : (
-          /* All other browsers (including WeChat desktop): Show video */
+          /* Show video (with error handling for WeChat) */
           <video
             autoPlay
             loop
@@ -45,6 +50,8 @@ const HeroSection = () => {
             x5-video-orientation="portraint"
             preload="auto"
             className="hero-video-full"
+            onError={handleVideoError}
+            onStalled={handleVideoError}
           >
             <source src="/hero-background.mp4" type="video/mp4" />
             Your browser does not support the video tag.
