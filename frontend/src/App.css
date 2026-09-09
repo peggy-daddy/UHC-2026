@@ -47,7 +47,8 @@ html {
 }
 
 .animate-fade-in {
-  animation: fadeIn 0.6s ease-in-out;
+  opacity: 0; /* Start hidden - no flash */
+  animation: fadeIn 0.6s ease-in-out forwards; /* forwards keeps final state */
 }
 
   max-height: 100% !important;
