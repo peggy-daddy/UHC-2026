@@ -1,7 +1,15 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { ArrowDown } from 'lucide-react';
 
 const HeroSection = () => {
+  const [isWeChat, setIsWeChat] = useState(false);
+
+  useEffect(() => {
+    // Detect WeChat browser
+    const isWeChatBrowser = /MicroMessenger/i.test(navigator.userAgent);
+    setIsWeChat(isWeChatBrowser);
+  }, []);
+
   const scrollToServices = () => {
     const element = document.getElementById('services');
     if (element) {
@@ -11,23 +19,34 @@ const HeroSection = () => {
 
   return (
     <section id="home" className="relative flex items-center justify-center bg-black overflow-hidden" style={{ minHeight: '120vh' }}>
-      {/* Video Background */}
+      {/* Video Background or Poster Image */}
       <div className="absolute inset-0 flex items-center justify-center bg-black">
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          webkit-playsinline="true"
-          x5-video-player-type="h5"
-          x5-video-player-fullscreen="false"
-          x5-video-orientation="portraint"
-          preload="auto"
-          className="hero-video-full"
-        >
-          <source src="/hero-background.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
+        {isWeChat ? (
+          /* WeChat: Show static poster image */
+          <img
+            src="/video-poster.jpg"
+            alt="DT House"
+            className="hero-video-full"
+            style={{ objectFit: 'cover' }}
+          />
+        ) : (
+          /* All other browsers: Show video */
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            webkit-playsinline="true"
+            x5-video-player-type="h5"
+            x5-video-player-fullscreen="false"
+            x5-video-orientation="portraint"
+            preload="auto"
+            className="hero-video-full"
+          >
+            <source src="/hero-background.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        )}
       </div>
       
       {/* Uniform dark overlay for text readability */}
