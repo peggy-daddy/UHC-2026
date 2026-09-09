@@ -5,9 +5,12 @@ const HeroSection = () => {
   const [isWeChat, setIsWeChat] = useState(false);
 
   useEffect(() => {
-    // Detect WeChat browser
+    // Detect WeChat browser on mobile devices only
     const isWeChatBrowser = /MicroMessenger/i.test(navigator.userAgent);
-    setIsWeChat(isWeChatBrowser);
+    const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+    const isWeChatMobile = isWeChatBrowser && isMobile;
+    
+    setIsWeChat(isWeChatMobile);
   }, []);
 
   const scrollToServices = () => {
@@ -22,7 +25,7 @@ const HeroSection = () => {
       {/* Video Background or Poster Image */}
       <div className="absolute inset-0 flex items-center justify-center bg-black">
         {isWeChat ? (
-          /* WeChat: Show static poster image */
+          /* WeChat Mobile: Show static poster image */
           <img
             src="/video-poster.jpg"
             alt="DT House"
@@ -30,7 +33,7 @@ const HeroSection = () => {
             style={{ objectFit: 'cover' }}
           />
         ) : (
-          /* All other browsers: Show video */
+          /* All other browsers (including WeChat desktop): Show video */
           <video
             autoPlay
             loop
