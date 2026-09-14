@@ -12,7 +12,7 @@ const partners = [
   { name: 'Capcon', logo: '/capcon-logo.png' },
   { name: 'GDS', logo: '/gds-logo.png' },
   { name: 'VNET', logo: '/vnet-logo.png' },
-  { name: 'Plus Renewables', logo: '/plus-renewables-logo.png' },
+  { name: 'Agate Green', logo: '/agate-green.png' },
   { name: 'Dinglong', logo: '/dinglong.png' },
   { name: 'Shenzhen innoX', logo: '/shenzhen-innox.png' },
   { name: 'JD International', logo: '/jd-international.png' },
