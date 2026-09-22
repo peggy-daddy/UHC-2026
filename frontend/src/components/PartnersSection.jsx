@@ -11,12 +11,12 @@ const partners = [
   { name: 'Lenovo', logo: '/lenovo-logo.png' },
   { name: 'Capcon', logo: '/capcon-logo.png' },
   { name: 'GDS', logo: '/gds-logo.png' },
-  { name: 'VNET', logo: '/vnet-logo.png' },
+  { name: 'Cens Cooling', logo: '/cens-cooling.png' },
   { name: 'Agate Green', logo: '/agate-green.png' },
   { name: 'Dinglong', logo: '/dinglong.png' },
-  { name: 'Shenzhen innoX', logo: '/shenzhen-innox.png' },
+  { name: 'JLL', logo: '/jll.png' },
   { name: 'JD International', logo: '/jd-international.png' },
-  { name: 'MBZUAI', logo: '/mbzuai.png' },
+  { name: 'BDX', logo: '/bdx.png' },
 ];
 
 const PartnersSection = () => {
