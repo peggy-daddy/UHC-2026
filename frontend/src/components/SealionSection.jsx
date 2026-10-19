@@ -1,12 +1,17 @@
 import React from 'react';
+import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const SealionSection = () => {
+  const [ref, isVisible] = useScrollAnimation();
+
   return (
     <section className="relative bg-black py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
-        {/* Horizontal line above */}
-        <div className="w-full h-px bg-white/20 mb-12"></div>
-        
+      <div 
+        ref={ref}
+        className={`max-w-7xl mx-auto transition-all duration-[1200ms] ${
+          isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-[60px]'
+        }`}
+      >
         <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12">
           {/* Sealion Logo */}
           <div className="flex-shrink-0">
@@ -22,9 +27,6 @@ const SealionSection = () => {
             We cover Southeast Asia out of our Singapore based entity Sealion Venture Partners Pte Ltd.
           </p>
         </div>
-        
-        {/* Horizontal line below */}
-        <div className="w-full h-px bg-white/20 mt-12"></div>
       </div>
     </section>
   );
