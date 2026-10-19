@@ -8,7 +8,7 @@ const SealionSection = () => {
     <section className="relative bg-black py-16 px-4 sm:px-6 lg:px-8">
       <div 
         ref={ref}
-        className={`max-w-7xl mx-auto transition-all duration-[1200ms] ${
+        className={`max-w-7xl mx-auto transition-all duration-700 ease-out ${
           isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-[60px]'
         }`}
       >
