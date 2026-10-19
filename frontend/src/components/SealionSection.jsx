@@ -1,0 +1,33 @@
+import React from 'react';
+
+const SealionSection = () => {
+  return (
+    <section className="relative bg-black py-16 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto">
+        {/* Horizontal line above */}
+        <div className="w-full h-px bg-white/20 mb-12"></div>
+        
+        <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12">
+          {/* Sealion Logo */}
+          <div className="flex-shrink-0">
+            <img 
+              src="/sealion-logo.png" 
+              alt="Sealion Venture Partners" 
+              className="h-16 md:h-20 w-auto"
+            />
+          </div>
+          
+          {/* Text */}
+          <p className="text-white text-lg md:text-xl font-light text-center md:text-left max-w-2xl">
+            We cover Southeast Asia out of our Singapore based entity Sealion Venture Partners Pte Ltd.
+          </p>
+        </div>
+        
+        {/* Horizontal line below */}
+        <div className="w-full h-px bg-white/20 mt-12"></div>
+      </div>
+    </section>
+  );
+};
+
+export default SealionSection;
