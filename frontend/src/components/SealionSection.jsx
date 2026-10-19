@@ -24,7 +24,7 @@ const SealionSection = () => {
           
           {/* Text */}
           <p className="text-white text-lg md:text-xl font-light text-center md:text-left max-w-2xl">
-            We cover Southeast Asia out of our Singapore based entity Sealion Venture Partners Pte Ltd.
+            We cover Southeast Asia out of our Singapore based affiliate Sealion Venture Partners Pte Ltd.
           </p>
         </div>
       </div>
