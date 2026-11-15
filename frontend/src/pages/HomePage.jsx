@@ -1,13 +1,11 @@
 import React from 'react';
 import Header from '../components/Header';
 import HeroSection from '../components/HeroSection';
-import ServicesSection from '../components/ServicesSection';
-import SealionSection from '../components/SealionSection';
+import PillarsSection from '../components/PillarsSection';
 import AboutSection from '../components/AboutSection';
-import CategoriesSection from '../components/CategoriesSection';
 import FourSectorsSection from '../components/FourSectorsSection';
 import PartnersSection from '../components/PartnersSection';
-import EdgeSection from '../components/EdgeSection';
+import SealionSection from '../components/SealionSection';
 import CTASection from '../components/CTASection';
 import ContactSection from '../components/ContactSection';
 import Footer from '../components/Footer';
@@ -17,13 +15,11 @@ const HomePage = () => {
     <div className="min-h-screen bg-black">
       <Header />
       <HeroSection />
-      <ServicesSection />
+      <PillarsSection />
       <FourSectorsSection />
       <AboutSection />
-      <CategoriesSection />
       <SealionSection />
       <PartnersSection />
-      <EdgeSection />
       <CTASection />
       <ContactSection />
       <Footer />
