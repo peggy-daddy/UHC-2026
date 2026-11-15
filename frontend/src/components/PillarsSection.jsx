@@ -35,7 +35,7 @@ const PillarsSection = () => {
     <section 
       id="pillars" 
       ref={sectionRef}
-      className={`py-12 sm:py-16 lg:py-20 bg-black fade-in-section ${isVisible ? 'is-visible' : ''}`}
+      className={`py-8 sm:py-12 lg:py-16 bg-black fade-in-section ${isVisible ? 'is-visible' : ''}`}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Introduction Text */}
@@ -69,7 +69,7 @@ const PillarsSection = () => {
                   </h3>
                 </div>
                 <div className="col-span-12 sm:col-span-6">
-                  <p className="text-sm sm:text-base text-gray-400 leading-relaxed">
+                  <p className="text-sm sm:text-base text-gray-400 leading-relaxed text-left">
                     {pillar.description}
                   </p>
                 </div>
