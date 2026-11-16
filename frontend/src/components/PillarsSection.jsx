@@ -6,25 +6,25 @@ const pillars = [
     number: '01',
     title: 'TALENT',
     description: 'Connecting hedge funds with top-tier quantitative researchers, traders, and technology specialists.',
-    partners: ['Partner Placeholder 1', 'Partner Placeholder 2', 'Partner Placeholder 3'],
+    partners: ['Wright Partners'],
   },
   {
     number: '02',
     title: 'COMPUTE',
     description: 'Access to high-performance computing infrastructure and data center resources for quantitative modeling.',
-    partners: ['Partner Placeholder 4', 'Partner Placeholder 5', 'Partner Placeholder 6'],
+    partners: ['GDS', 'BDX', 'Cens Cooling', 'Lenovo'],
   },
   {
     number: '03',
     title: 'CAPITAL',
     description: 'Strategic capital partnerships and investor networks to fuel growth and expansion.',
-    partners: ['Partner Placeholder 7', 'Partner Placeholder 8', 'Partner Placeholder 9'],
+    partners: ['Sinarmars', 'JD International', 'Sygnum'],
   },
   {
     number: '04',
     title: 'DATA',
     description: 'Premium alternative data sources, market intelligence, and analytics platforms.',
-    partners: ['Partner Placeholder 10', 'Partner Placeholder 11', 'Partner Placeholder 12'],
+    partners: ['Datature', 'Distilla', 'Climind'],
   },
 ];
 
@@ -63,12 +63,10 @@ const PillarsSection = () => {
                 <div className="col-span-2 sm:col-span-1">
                   <div className="text-base sm:text-lg font-normal text-gray-600">{pillar.number}</div>
                 </div>
-                <div className="col-span-10 sm:col-span-5">
-                  <h3 className="text-base sm:text-lg font-normal text-white uppercase tracking-wide">
+                <div className="col-span-10 sm:col-span-11">
+                  <h3 className="text-base sm:text-lg font-normal text-white uppercase tracking-wide mb-4">
                     {pillar.title}
                   </h3>
-                </div>
-                <div className="col-span-12 sm:col-span-6">
                   <p className="text-sm sm:text-base text-gray-400 leading-relaxed text-left">
                     {pillar.description}
                   </p>
