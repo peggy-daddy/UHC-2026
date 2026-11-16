@@ -5,25 +5,25 @@ const pillars = [
   {
     number: '01',
     title: 'TALENT',
-    description: 'Connecting hedge funds with top-tier quantitative researchers, traders, and technology specialists.',
+    description: 'Access to professionals with relevant expertise.',
     partners: ['Wright Partners'],
   },
   {
     number: '02',
     title: 'COMPUTE',
-    description: 'Access to high-performance computing infrastructure and data center resources for quantitative modeling.',
+    description: 'Access to high-performance computing infrastructure and data center resources.',
     partners: ['GDS', 'BDX', 'Cens Cooling', 'Lenovo'],
   },
   {
     number: '03',
     title: 'CAPITAL',
-    description: 'Strategic capital partnerships and investor networks to fuel growth and expansion.',
+    description: 'Strategic partnerships and networks to fuel growth and success.',
     partners: ['Sinarmars', 'JD International', 'Sygnum'],
   },
   {
     number: '04',
     title: 'DATA',
-    description: 'Premium alternative data sources, market intelligence, and analytics platforms.',
+    description: 'Market intelligence and analytics platforms.',
     partners: ['Datature', 'Distilla', 'Climind'],
   },
 ];
