@@ -91,18 +91,18 @@ const PillarsSection = () => {
 
               {/* Partner Companies */}
               <div className="ml-[16.66%] sm:ml-[8.33%] mt-6">
-                <div className="flex flex-wrap gap-4 md:gap-6 items-center">
+                <div className="flex flex-wrap gap-6 md:gap-8 items-center">
                   {pillar.partners.map((partner, pIndex) => (
                     <div
                       key={pIndex}
-                      className="h-16 md:h-24 flex items-center justify-center relative group"
+                      className="h-20 md:h-32 flex items-center justify-center relative group"
                     >
                       {partner.logo ? (
                         <>
                           <img 
                             src={partner.logo} 
                             alt={partner.name}
-                            className="h-14 md:h-20 w-auto object-contain max-w-[120px] md:max-w-[180px]"
+                            className="h-16 md:h-28 w-auto object-contain max-w-[160px] md:max-w-[240px]"
                           />
                           {partner.description && (
                             <div className="hidden md:block absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 w-64 px-4 py-3 bg-white text-black text-sm rounded shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none z-50">
