@@ -3,7 +3,6 @@ import Header from '../components/Header';
 import HeroSection from '../components/HeroSection';
 import PillarsSection from '../components/PillarsSection';
 import AboutSection from '../components/AboutSection';
-import PartnersSection from '../components/PartnersSection';
 import SealionSection from '../components/SealionSection';
 import CTASection from '../components/CTASection';
 import ContactSection from '../components/ContactSection';
@@ -17,7 +16,6 @@ const HomePage = () => {
       <PillarsSection />
       <AboutSection />
       <SealionSection />
-      <PartnersSection />
       <CTASection />
       <ContactSection />
       <Footer />
