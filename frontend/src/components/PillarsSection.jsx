@@ -7,7 +7,7 @@ const pillars = [
     title: 'TALENT',
     description: 'Access to professionals with relevant expertise.',
     partners: [
-      { name: 'Wright Partners', logo: '/wright-partners.png' },
+      { name: 'Wright Partners', logo: '/wright-partners.png', description: null },
     ],
   },
   {
@@ -15,10 +15,10 @@ const pillars = [
     title: 'COMPUTE',
     description: 'Access to high-performance computing infrastructure and data center resources.',
     partners: [
-      { name: 'GDS', logo: '/gds-logo.png' },
-      { name: 'BDX', logo: '/bdx.png' },
-      { name: 'Cens Cooling', logo: '/cens-cooling.png' },
-      { name: 'Lenovo', logo: '/lenovo-logo.png' },
+      { name: 'GDS', logo: '/gds-logo.png', description: null },
+      { name: 'BDX', logo: '/bdx.png', description: null },
+      { name: 'Cens Cooling', logo: '/cens-cooling.png', description: null },
+      { name: 'Lenovo', logo: '/lenovo-logo.png', description: null },
     ],
   },
   {
@@ -26,9 +26,10 @@ const pillars = [
     title: 'CAPITAL',
     description: 'Strategic partnerships and networks to fuel growth and success.',
     partners: [
-      { name: 'Sinarmars', logo: '/sinarmars-logo.png' },
-      { name: 'JD International', logo: '/jd-international.png' },
-      { name: 'Sygnum', logo: '/sygnum.png' },
+      { name: 'Sinarmars', logo: '/sinarmars-logo.png', description: null },
+      { name: 'JD International', logo: '/jd-international.png', description: null },
+      { name: 'Sygnum', logo: '/sygnum.png', description: 'A regulated digital asset bank with over US$5 billion in client assets.' },
+      { name: 'Growhill Wealth', logo: '/growhill-wealth.png', description: 'An AI-native wealth platform with over US$1 billion in client assets.' },
     ],
   },
   {
@@ -36,9 +37,9 @@ const pillars = [
     title: 'DATA',
     description: 'Market intelligence and analytics platforms.',
     partners: [
-      { name: 'Datature', logo: '/datature-logo.png' },
-      { name: 'Distilla', logo: '/distilla.png' },
-      { name: 'Climind', logo: '/climind-logo.png' },
+      { name: 'Datature', logo: '/datature-logo.png', description: 'A computer vision labelling platform backed by Openspace Ventures.' },
+      { name: 'Distilla', logo: '/distilla.png', description: 'A data and methodology provider serving tier-1 hedge funds and backed by GSR.' },
+      { name: 'Climind', logo: '/climind-logo.png', description: 'Provides AI-powered ESG reporting to listed companies and financial institutions.' },
     ],
   },
 ];
@@ -94,14 +95,25 @@ const PillarsSection = () => {
                   {pillar.partners.map((partner, pIndex) => (
                     <div
                       key={pIndex}
-                      className="h-16 flex items-center justify-center"
+                      className="h-16 flex items-center justify-center relative group"
                     >
                       {partner.logo ? (
-                        <img 
-                          src={partner.logo} 
-                          alt={partner.name}
-                          className="h-12 w-auto object-contain"
-                        />
+                        <>
+                          <img 
+                            src={partner.logo} 
+                            alt={partner.name}
+                            className="h-12 w-auto object-contain"
+                          />
+                          {partner.description && (
+                            <div className="hidden md:block absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 w-64 px-4 py-3 bg-white text-black text-sm rounded shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none z-50">
+                              <div className="font-medium mb-1">{partner.name}</div>
+                              <div className="text-xs text-gray-700">{partner.description}</div>
+                              <div className="absolute top-full left-1/2 transform -translate-x-1/2 -mt-1">
+                                <div className="border-8 border-transparent border-t-white"></div>
+                              </div>
+                            </div>
+                          )}
+                        </>
                       ) : (
                         <div className="px-4 py-2 bg-gray-900 border border-gray-800 rounded text-sm text-gray-400">
                           {partner.name}
