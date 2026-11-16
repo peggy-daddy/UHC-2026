@@ -102,28 +102,20 @@
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
 
-user_problem_statement: "Test the updated partner logos section without hover effects on the DT House website - verify hover effects removed and logos at full opacity"
+user_problem_statement: "DT House corporate website redesign for emerging hedge funds - temp-preview branch experimental redesign with 4 pillars (Talent/Compute/Capital/Data) featuring photo-style layout with partner logos in 2x2 grids, maintaining hover animations and tooltips for select partners"
 
 frontend:
-  - task: "Category tile images display"
+  - task: "Four Pillars Section - Photo Layout with Partner Logos"
     implemented: true
-    working: true
-    file: "/app/frontend/src/components/CategoriesSection.jsx"
+    working: "NA"
+    file: "/app/frontend/src/components/PillarsSection.jsx"
     stuck_count: 0
     priority: "high"
-    needs_retesting: false
+    needs_retesting: true
     status_history:
-        - working: true
-          agent: "testing"
-          comment: "All 4 category tile images verified and working correctly. SEMICONDUCTOR & MATERIALS has colorful semiconductor chip image (2000x1309px), ENERGY & INFRASTRUCTURE has industrial infrastructure/silo image (1500x2000px), ESG PROJECTS has sustainability image from Unsplash (800x458px), FINANCE has business/finance image with people working (340x274px). All images loading without errors, proper aspect ratios (1.09), fitting correctly within 256px height cards. Desktop viewport (1920x800) displays all 4 cards in single row as designed."
-
-  - task: "Partner logos section display"
-    implemented: true
-    working: true
-    file: "/app/frontend/src/components/PartnersSection.jsx"
-    stuck_count: 0
-    priority: "high"
-    needs_retesting: false
+        - working: "NA"
+          agent: "main"
+          comment: "Implemented photo-style layout for 4 pillars section. Each pillar (TALENT/COMPUTE/CAPITAL/DATA) displays as bordered card with title, number, description, and 2x2 partner logo grid. Partner logos show in white background containers. Hover tooltips with scaling (scale-110) implemented ONLY for partners with descriptions: Sygnum, Growhill Wealth, Datature, Distilla, Climind. Other logos (Wright Partners, GDS, BDX, Cens Cooling, Lenovo, Sinarmars, JD International) remain static without hover effects. Desktop uses 2-column pillar grid (md:grid-cols-2), mobile stacks vertically. All logos use 2-per-row layout (grid-cols-2) on all viewports. Initial visual verification shows correct layout and hover behavior. Needs comprehensive responsive testing across viewports."
     status_history:
         - working: true
           agent: "testing"
@@ -148,19 +140,21 @@ frontend:
           comment: "HOVER EFFECTS REMOVED - FULL OPACITY VERIFIED - Partner logos section successfully updated to remove hover effects. ALL REQUIREMENTS CONFIRMED: ✓ Hover effect REMOVED: Logos do NOT change opacity when hovering. ✓ All logos at FULL OPACITY (100%): All 12 logos measured at opacity = 1.0 at all times. ✓ Hover effect classes REMOVED: No opacity-70, hover:opacity-100, or transition-opacity classes present. ✓ Logo classes correct: w-full, h-auto, object-contain, max-h-24 (verified in code and DOM). ✓ Scroll animation (fade-in effect) STILL WORKS: Section has fade-in-section class, is-visible class triggers on scroll. ✓ Fade-in animation parameters CORRECT: 1.2s duration, 60px translateY (verified in App.css: 'opacity 1.2s ease-out, transform 1.2s ease-out'). ✓ All 12 partner logos display correctly: Sinarmars, Datature, LibrAI, Negawall, Fairatmos, Climind, Lenovo, Capcon, GDS, VNET, Plus Renewables, SPT. ✓ Logo sizing maintained: max-h-24 (96px), measured at 373.3px × 96px. ✓ 3-column grid layout UNCHANGED: grid-cols-3, gap-8 lg:gap-12 verified. ✓ Multiple hover tests performed: Tested 5 logos, all stayed at opacity 1.0 during hover. ✓ Visual verification: Screenshots show logos at full brightness before, during, and after hover - no visual change. Desktop viewport (1920x800) tested. No console errors. All requirements from review request successfully verified."
 
 metadata:
-  created_by: "testing_agent"
-  version: "1.0"
-  test_sequence: 7
+  created_by: "main_agent"
+  version: "2.0"
+  test_sequence: 8
   run_ui: true
 
 test_plan:
   current_focus:
-    - "Partner logos section display"
+    - "Four Pillars Section - Photo Layout with Partner Logos"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
 
 agent_communication:
+    - agent: "main"
+      message: "Pillars section redesigned to photo-style layout per user request. Visual verification complete - layout, hover tooltips, and responsive behavior appear correct. Requesting comprehensive frontend testing across desktop (1920x1080), tablet (768x1024), and mobile (390x844) viewports. Key test areas: 1) 2-column pillar grid on desktop, single column on mobile 2) 2x2 logo grid within each pillar on all viewports 3) Hover tooltips appear ONLY on 5 partners with descriptions (Sygnum, Growhill, Distilla, Datature, Climind) 4) Logo scaling on hover works for description-enabled partners only 5) Mobile alignment clean under pillar headings 6) All 4 pillars render correctly with proper partner assignments."
     - agent: "testing"
       message: "Completed verification test of category tile images. All 4 images (SEMICONDUCTOR & MATERIALS, ENERGY & INFRASTRUCTURE, ESG PROJECTS, FINANCE) are loading correctly with proper dimensions and aspect ratios. No issues found. Screenshots captured showing all cards displayed properly on desktop viewport."
     - agent: "testing"
