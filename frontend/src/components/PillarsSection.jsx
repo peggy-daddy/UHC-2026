@@ -6,25 +6,40 @@ const pillars = [
     number: '01',
     title: 'TALENT',
     description: 'Access to professionals with relevant expertise.',
-    partners: ['Wright Partners'],
+    partners: [
+      { name: 'Wright Partners', logo: '/wright-partners.png' },
+    ],
   },
   {
     number: '02',
     title: 'COMPUTE',
     description: 'Access to high-performance computing infrastructure and data center resources.',
-    partners: ['GDS', 'BDX', 'Cens Cooling', 'Lenovo'],
+    partners: [
+      { name: 'GDS', logo: '/gds-logo.png' },
+      { name: 'BDX', logo: '/bdx.png' },
+      { name: 'Cens Cooling', logo: '/cens-cooling.png' },
+      { name: 'Lenovo', logo: '/lenovo-logo.png' },
+    ],
   },
   {
     number: '03',
     title: 'CAPITAL',
     description: 'Strategic partnerships and networks to fuel growth and success.',
-    partners: ['Sinarmars', 'JD International', 'Sygnum'],
+    partners: [
+      { name: 'Sinarmars', logo: '/sinarmars-logo.png' },
+      { name: 'JD International', logo: '/jd-international.png' },
+      { name: 'Sygnum', logo: null }, // Placeholder - no logo yet
+    ],
   },
   {
     number: '04',
     title: 'DATA',
     description: 'Market intelligence and analytics platforms.',
-    partners: ['Datature', 'Distilla', 'Climind'],
+    partners: [
+      { name: 'Datature', logo: '/datature-logo.png' },
+      { name: 'Distilla', logo: null }, // Placeholder - no logo yet
+      { name: 'Climind', logo: '/climind-logo.png' },
+    ],
   },
 ];
 
@@ -75,13 +90,23 @@ const PillarsSection = () => {
 
               {/* Partner Companies */}
               <div className="ml-0 sm:ml-[8.33%] mt-6">
-                <div className="flex flex-wrap gap-3">
+                <div className="flex flex-wrap gap-6 items-center">
                   {pillar.partners.map((partner, pIndex) => (
                     <div
                       key={pIndex}
-                      className="px-4 py-2 bg-gray-900 border border-gray-800 rounded text-sm text-gray-400"
+                      className="h-16 flex items-center justify-center"
                     >
-                      {partner}
+                      {partner.logo ? (
+                        <img 
+                          src={partner.logo} 
+                          alt={partner.name}
+                          className="h-12 w-auto object-contain"
+                        />
+                      ) : (
+                        <div className="px-4 py-2 bg-gray-900 border border-gray-800 rounded text-sm text-gray-400">
+                          {partner.name}
+                        </div>
+                      )}
                     </div>
                   ))}
                 </div>
