@@ -1,0 +1,16 @@
+{
+  "summary": "Verified mobile and desktop alignment fix for partner logos in the 4 Pillars section on DT House homepage. Measured actual DOM positions of pillar titles and partner logo containers on both viewports.",
+  "tested_scope": ["frontend"],
+  "passed": [
+    "Mobile (390px): Partner logos container aligns with TALENT/COMPUTE/CAPITAL/DATA titles. titleLeft=78.3px, partnersLeft=75.6px (diff=-3px, visually aligned).",
+    "Desktop (1920px): Partner logos aligned with pillar titles. titleLeft=509.3px, partnersLeft=506.6px (diff=-3px).",
+    "ml-[16.66%] sm:ml-[8.33%] classes correctly applied in PillarsSection.jsx line 93.",
+    "All 4 pillars (TALENT, COMPUTE, CAPITAL, DATA) show consistent alignment on both viewports.",
+    "Screenshots confirm visual alignment: logos no longer flush with number column on mobile."
+  ],
+  "failed": [],
+  "action_items": [],
+  "success_rate": {"backend": "N/A (not tested)", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}
