@@ -91,7 +91,7 @@ const PillarsSection = () => {
 
               {/* Partner Companies */}
               <div className="ml-[16.66%] sm:ml-[8.33%] mt-6">
-                <div className="flex flex-wrap gap-5 md:gap-6 items-center">
+                <div className="flex flex-wrap gap-4 md:gap-6 items-center">
                   {pillar.partners.map((partner, pIndex) => (
                     <div
                       key={pIndex}
@@ -102,7 +102,9 @@ const PillarsSection = () => {
                           <img 
                             src={partner.logo} 
                             alt={partner.name}
-                            className="h-16 md:h-24 w-auto object-contain max-w-[140px] md:max-w-[200px] transition-all duration-200 md:group-hover:outline md:group-hover:outline-1 md:group-hover:outline-white md:group-hover:outline-offset-4"
+                            className={`h-16 md:h-24 w-auto object-contain max-w-[140px] md:max-w-[200px] transition-transform duration-200 ${
+                              partner.description ? 'md:group-hover:scale-110' : ''
+                            }`}
                           />
                           {partner.description && (
                             <div className="hidden md:block absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 w-64 px-4 py-3 bg-white text-black text-sm rounded shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none z-50">
