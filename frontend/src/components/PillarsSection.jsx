@@ -28,7 +28,7 @@ const pillars = [
     partners: [
       { name: 'Sinarmars', logo: '/sinarmars-logo.png' },
       { name: 'JD International', logo: '/jd-international.png' },
-      { name: 'Sygnum', logo: null }, // Placeholder - no logo yet
+      { name: 'Sygnum', logo: '/sygnum.png' },
     ],
   },
   {
@@ -37,7 +37,7 @@ const pillars = [
     description: 'Market intelligence and analytics platforms.',
     partners: [
       { name: 'Datature', logo: '/datature-logo.png' },
-      { name: 'Distilla', logo: null }, // Placeholder - no logo yet
+      { name: 'Distilla', logo: '/distilla.png' },
       { name: 'Climind', logo: '/climind-logo.png' },
     ],
   },
