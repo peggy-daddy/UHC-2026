@@ -90,7 +90,7 @@ const PillarsSection = () => {
               </div>
 
               {/* Partner Companies */}
-              <div className="ml-0 sm:ml-[8.33%] mt-6">
+              <div className="ml-[16.66%] sm:ml-[8.33%] mt-6">
                 <div className="flex flex-wrap gap-6 items-center">
                   {pillar.partners.map((partner, pIndex) => (
                     <div
