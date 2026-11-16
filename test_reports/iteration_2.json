@@ -1,0 +1,24 @@
+{
+  "summary": "Tested the new PillarsSection photo-style layout across desktop (1920x1080), tablet (768x1024), and mobile (390x844) viewports. All 4 pillars (TALENT 01, COMPUTE 02, CAPITAL 03, DATA 04) render as bordered cards with correct titles, numbers, descriptions, and partner logo grids. Hover tooltips work correctly on the 5 partners with descriptions (Sygnum verified visually); non-description partners (e.g., Wright Partners) show no tooltip. Responsive grid behavior confirmed. Scroll fade-in animation triggers properly.",
+  "tested_scope": ["frontend"],
+  "passed": [
+    "All 4 pillar titles present: TALENT, COMPUTE, CAPITAL, DATA",
+    "All 4 pillar numbers rendered: 01, 02, 03, 04",
+    "12 partner logos total match expected assignments (Talent:1, Compute:4, Capital:4, Data:3)",
+    "4 bordered pillar cards rendered",
+    "Desktop (1920x1080): 2-column pillar grid, 2x2 logo grid inside each card",
+    "Tablet (768x1024): pillar grid is 2 columns (336px 336px)",
+    "Mobile (390x844): pillars stack to single column (358px), partner logos remain 2-per-row (138px 138px)",
+    "Sygnum tooltip (Capital) displays correctly on hover with partner name + description in white box",
+    "Wright Partners (no description) shows NO tooltip on hover (0 tooltip divs)",
+    "5 hidden md:block tooltip elements present matching 5 described partners (Sygnum, Growhill Wealth, Datature, Distilla, Climind)",
+    "Mobile tooltips hidden via `hidden md:block` class",
+    "Section scroll animation (fade-in) applies `is-visible` class on scroll",
+    "Numbers positioned top-right of each card (text-gray-700), titles top-left"
+  ],
+  "failed": [],
+  "action_items": [],
+  "success_rate": {"backend": "n/a (frontend-only)", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}
