@@ -21,7 +21,7 @@ const HeroSection = () => {
   };
 
   return (
-    <section id="home" className="relative flex items-center justify-center bg-black overflow-hidden" style={{ minHeight: '100vh' }}>
+    <section id="home" className="relative flex items-center justify-center bg-black overflow-hidden" style={{ minHeight: '120vh' }}>
       {/* Video Background or Poster for WeChat Mobile */}
       <div className="absolute inset-0 flex items-center justify-center bg-black">
         {isWeChatMobile ? (
