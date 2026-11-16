@@ -22,7 +22,7 @@ const Footer = () => {
               className="h-8 w-auto mb-4"
             />
             <p className="text-sm sm:text-base text-gray-400">
-              Building the foundation of AI infrastructure
+              Empowering emerging hedge funds to succeed.
             </p>
           </div>
 
