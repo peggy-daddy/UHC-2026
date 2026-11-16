@@ -51,7 +51,7 @@ const PillarsSection = () => {
     <section 
       id="pillars" 
       ref={sectionRef}
-      className={`pt-4 pb-8 sm:pt-6 sm:pb-12 lg:pt-8 lg:pb-16 bg-black fade-in-section ${isVisible ? 'is-visible' : ''}`}
+      className={`pt-2 pb-8 sm:pt-2 sm:pb-12 lg:pt-2 lg:pb-16 bg-black fade-in-section ${isVisible ? 'is-visible' : ''}`}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Introduction Text */}
