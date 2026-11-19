@@ -12,7 +12,7 @@ const AboutSection = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="border-t border-gray-800 pt-12 sm:pt-16 mb-8 sm:mb-12">
-          <h2 className="text-sm font-normal text-gray-600 uppercase tracking-wider mb-8">WHO WE ARE</h2>
+          <h2 className="text-sm font-normal text-gray-600 uppercase tracking-wider mb-8">WHAT WE DO</h2>
           <p className="max-w-6xl text-2xl sm:text-3xl md:text-4xl text-white leading-relaxed font-light">
             DT House supplies compute to emerging hedge fund clients, anchored by a 200MW powered site it co-owns in Busan, South Korea.
           </p>

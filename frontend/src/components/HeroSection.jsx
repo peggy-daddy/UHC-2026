@@ -73,7 +73,7 @@ const HeroSection = () => {
               textShadow: '0 2px 8px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.6)'
             }}
           >
-            Delta Token - where capital and compute flow into one House
+            Delta Token - where capital options and compute flow under one house
           </p>
 
           <button
