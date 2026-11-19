@@ -73,7 +73,7 @@ const HeroSection = () => {
               textShadow: '0 2px 8px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.6)'
             }}
           >
-            DT — where energy, intelligence and capital flow in one House
+            Delta Token - where capital and compute flow into one House
           </p>
 
           <button

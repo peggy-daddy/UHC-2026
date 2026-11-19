@@ -12,7 +12,7 @@ const pillars = [
   },
   {
     number: '02',
-    title: 'COMPUTE',
+    title: 'COMPUTING',
     description: 'Access to high-performance computing infrastructure and data center resources.',
     partners: [
       { name: 'GDS', logo: '/gds-logo.png', description: null },
@@ -27,7 +27,7 @@ const pillars = [
     description: 'Strategic partnerships and networks to fuel growth and success.',
     partners: [
       { name: 'Sinarmars', logo: '/sinarmars-logo.png', description: null },
-      { name: 'JD International', logo: '/jd-international.png', description: null },
+      { name: 'First Fidelity Capital', logo: '/ffc-logo.png', description: null },
       { name: 'Sygnum', logo: '/sygnum.png', description: 'A regulated digital asset bank with over US$5 billion in client assets.' },
       { name: 'Growhill Wealth', logo: '/growhill-wealth.png', description: 'An AI-native wealth platform with over US$1 billion in client assets.' },
     ],
