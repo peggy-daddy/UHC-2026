@@ -31,8 +31,8 @@ const Header = () => {
         <div className="flex items-center justify-between h-16 sm:h-20">
           <div className="flex items-center">
             <img 
-              src="/logo.png" 
-              alt="DT House Logo" 
+              src="/upperhouse-capital-logo.jpg"
+              alt="Upperhouse Capital logo"
               className="h-10 sm:h-12 lg:h-14 w-auto"
             />
           </div>
@@ -50,12 +50,6 @@ const Header = () => {
               className="text-sm font-medium transition-colors hover:text-gray-300 text-white"
             >
               About
-            </button>
-            <button
-              onClick={() => scrollToSection('contact')}
-              className="text-sm font-medium transition-colors hover:text-gray-300 text-white"
-            >
-              Contact
             </button>
           </nav>
 
@@ -88,12 +82,6 @@ const Header = () => {
               className="block w-full text-left px-3 py-2 text-base font-medium text-white hover:bg-gray-900 rounded-md"
             >
               About
-            </button>
-            <button
-              onClick={() => scrollToSection('contact')}
-              className="block w-full text-left px-3 py-2 text-base font-medium text-white hover:bg-gray-900 rounded-md"
-            >
-              Contact
             </button>
           </nav>
         </div>

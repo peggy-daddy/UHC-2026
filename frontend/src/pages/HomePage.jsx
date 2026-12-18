@@ -4,8 +4,6 @@ import HeroSection from '../components/HeroSection';
 import PillarsSection from '../components/PillarsSection';
 import AboutSection from '../components/AboutSection';
 import SealionSection from '../components/SealionSection';
-import CTASection from '../components/CTASection';
-import ContactSection from '../components/ContactSection';
 import Footer from '../components/Footer';
 
 const HomePage = () => {
@@ -16,8 +14,6 @@ const HomePage = () => {
       <PillarsSection />
       <AboutSection />
       <SealionSection />
-      <CTASection />
-      <ContactSection />
       <Footer />
     </div>
   );

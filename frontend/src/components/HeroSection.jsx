@@ -28,7 +28,7 @@ const HeroSection = () => {
           /* WeChat Mobile: Default to poster image */
           <img
             src="/video-poster.jpg"
-            alt="DT House"
+            alt=""
             className="hero-video-full"
             style={{ objectFit: 'cover' }}
           />
@@ -58,13 +58,13 @@ const HeroSection = () => {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-32 text-center">
         <div className="space-y-6 sm:space-y-8">
           <h1 
-            className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-light text-white leading-tight tracking-wider"
+            className="text-[clamp(1.85rem,7vw,6rem)] font-light text-white leading-tight tracking-wider"
             style={{
               textShadow: '0 4px 12px rgba(0,0,0,0.9), 0 0 30px rgba(0,0,0,0.7)'
             }}
           >
-            DT<br />
-            HOUSE
+            Upperhouse<br />
+            Capital
           </h1>
 
           <p 
@@ -73,7 +73,7 @@ const HeroSection = () => {
               textShadow: '0 2px 8px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.6)'
             }}
           >
-            Delta Token - where capital options and compute flow under one house
+            Where capital and compute come together
           </p>
 
           <button

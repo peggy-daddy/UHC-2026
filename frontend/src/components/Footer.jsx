@@ -17,8 +17,8 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <img 
-              src="/logo.png" 
-              alt="DT House Logo" 
+              src="/upperhouse-capital-logo.jpg"
+              alt="Upperhouse Capital logo"
               className="h-8 w-auto mb-4"
             />
             <p className="text-sm sm:text-base text-gray-400">
@@ -42,12 +42,6 @@ const Footer = () => {
               >
                 About
               </button>
-              <button
-                onClick={() => scrollToSection('contact')}
-                className="block text-sm sm:text-base text-gray-400 hover:text-white transition-colors"
-              >
-                Contact
-              </button>
             </nav>
           </div>
 
@@ -69,7 +63,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-gray-800 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
           <p className="text-xs sm:text-sm text-gray-400">
-            Copyright 2024© DT HOUSE
+            Copyright 2024© Upperhouse Capital
           </p>
           <p className="text-xs sm:text-sm text-gray-400">
             Masdar City, Abu Dhabi, UAE

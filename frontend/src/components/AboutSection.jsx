@@ -14,7 +14,7 @@ const AboutSection = () => {
         <div className="border-t border-gray-800 pt-12 sm:pt-16 mb-8 sm:mb-12">
           <h2 className="text-sm font-normal text-gray-600 uppercase tracking-wider mb-8">WHAT WE DO</h2>
           <p className="max-w-6xl text-2xl sm:text-3xl md:text-4xl text-white leading-relaxed font-light">
-            DT House supplies compute to emerging hedge fund clients, anchored by a 200MW powered site in Busan, South Korea.
+            Upperhouse Capital supplies compute to emerging hedge fund clients, anchored by a 200MW powered site in Busan, South Korea.
           </p>
         </div>
       </div>
