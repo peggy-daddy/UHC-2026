@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.css": "./static/css/main.aa4aa30d.css",
+    "main.js": "./static/js/main.fab4cebb.js",
+    "index.html": "./index.html"
+  },
+  "entrypoints": [
+    "static/css/main.aa4aa30d.css",
+    "static/js/main.fab4cebb.js"
+  ]
+}
