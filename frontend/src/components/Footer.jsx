@@ -21,12 +21,9 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-gray-800 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
+        <div className="pt-8 border-t border-gray-800">
           <p className="text-xs sm:text-sm text-gray-400">
             Copyright 2024© Upperhouse Capital
-          </p>
-          <p className="text-xs sm:text-sm text-gray-400">
-            Masdar City, Abu Dhabi, UAE
           </p>
         </div>
       </div>
